@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Valley-Product/static/css/main.b598ffee.css",
+    "main.js": "/Valley-Product/static/js/main.df3dfd4c.js",
+    "index.html": "/Valley-Product/index.html",
+    "main.b598ffee.css.map": "/Valley-Product/static/css/main.b598ffee.css.map",
+    "main.df3dfd4c.js.map": "/Valley-Product/static/js/main.df3dfd4c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b598ffee.css",
+    "static/js/main.df3dfd4c.js"
+  ]
+}
